@@ -17,5 +17,5 @@ Also for development testing the start.sh script has a -b flag to start the cont
 
 ### Related Projects:
 Our project serves as a wrapper for the following two projects simplifying usage & adding features to them.
-https://github.com/kiwix
-https://github.com/openzim/zimit
+- https://github.com/kiwix
+- https://github.com/openzim/zimit
