@@ -95,6 +95,7 @@ def access_library():
         files = zim_files()
 
         print("\n=== Library ===")
+        print("Select file to query it & create page list.")
 
         if not files:
             print("The library is empty.")
@@ -117,26 +118,7 @@ def access_library():
             print("Invalid selection.")
             continue
 
-        zim_menu(selected)
-
-
-def zim_menu(zim_file):
-    while True:
-        print(f"\n=== {zim_file.name} ===")
-        print("1. Query")
-        print("2. Cache")
-        print("b. Back")
-
-        choice = input("\nChoose an option: ").strip().lower()
-
-        if choice == "1":
-            readingList.queryAndMakeList(zim_file)
-        elif choice == "2":
-            cachePages.createCache(zim_file)
-        elif choice == "b":
-            return
-        else:
-            print("Invalid option.")
+        readingList.queryAndMakeList(selected)
 
 
 def serve_library():
